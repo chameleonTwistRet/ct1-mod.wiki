@@ -37,8 +37,6 @@ _sprintfcat(&stringBuffer, "text %d", value);       // Add a space if necessary 
 ```
 
 # PRINTING AND CONVERSION
-
-## Note
 It is important to note that for text to appear in the game it must be in EUC-JP format.
 Whereas ascii uses a char, we must use u16 buffers for this as the chameleon twist EUC-JP charcater-set is two-byte. We have built a function to do this conversion for you, so use the string manipulation above and then follow below:
 
