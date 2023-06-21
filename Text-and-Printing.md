@@ -16,7 +16,7 @@ _bzero(&stringBuffer sizeof(stringBuffer));
 ## Concatenation:
 Strictly speaking concatenation here only appends to the end of a string, but we use concatenation to an empty buffer to ***set*** a string.
 
-**text.c** :: `char* strcat(char* dest, const char str);`
+**text.c** :: `char* strcat(char* destination, const char string);`
 
 ### Usage:
 ```
@@ -26,6 +26,7 @@ strcat(&stringBuffer, " thats cool");        // string = "wow thats cool"
 ```
 
 ## Formatting Values
+In order to insert values into strings you can use the sprintf like functions:
 
 ```
 // Set stringBuffer equal to the string
