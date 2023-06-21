@@ -23,6 +23,16 @@ strcat(&stringBuffer, "wow");                // string = "wow"
 strcat(&stringBuffer, " thats cool");        // string = "wow thats cool"
 ```
 
+## Formatting Values
+
+```
+// Set stringBuffer equal to the string
+_sprtinf(&stringBuffer, "text %d", value);   // string = "text 40" (for example)
+
+// Append sprintf to the current string
+_sprintf(&(stringBuffer[strlength_custom(stringBuffer)], "text %d", value);      // Add a space if necessary when appending
+```
+
 # PRINTING AND CONVERSION
 
 ## Note
