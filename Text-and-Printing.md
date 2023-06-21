@@ -22,5 +22,5 @@ Whereas ascii uses a char, we must use u16 buffers for this as the chameleon twi
 ### Usage:
 // Given a buffer with text for example: `stringBuffer = "test"`
 ```
-convertAsciiToText(&printBuffer, stringBuffer);
+convertAsciiToText(&printBuffer, stringBuffer);                     //printBuffer is now valid for Printing
 ```
