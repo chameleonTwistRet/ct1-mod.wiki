@@ -14,6 +14,8 @@ _bzero(&stringBuffer sizeof(stringBuffer));
 ```
 
 ## Concatenation:
+Strictly speaking concatenation here only appends to the end of a string, but we use concatenation to an empty buffer to ***set*** a string.
+
 **text.c** :: `char* strcat(char* dest, const char str);`
 
 ### Usage:
