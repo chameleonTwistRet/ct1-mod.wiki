@@ -29,10 +29,10 @@ strcat(&stringBuffer, " thats cool");        // string = "wow thats cool"
 
 ```
 // Set stringBuffer equal to the string
-_sprtinf(&stringBuffer, "text %d", value);   // string = "text 40" (for example)
+_sprtinf(&stringBuffer, "text %d", value);         // string = "text 40" (for example)
 
-// Append sprintf to the current string
-_sprintf(&(stringBuffer[strlength_custom(stringBuffer)], "text %d", value);      // Add a space if necessary when appending
+// Append sprintf to the current string (similar to strcat usage)
+_sprintfcat(&stringBuffer, "text %d", value);       // Add a space if necessary when appending
 ```
 
 # PRINTING AND CONVERSION
