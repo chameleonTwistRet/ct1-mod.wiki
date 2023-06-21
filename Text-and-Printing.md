@@ -1,5 +1,18 @@
 # STRING MANIPULATION
 
+## Creating a string buffer
+In the file you wish to use a string in create a variable near the top like so:
+```
+char stringBuffer[0x100];                    //0x100 should be plenty of size
+```
+
+## Updating text in a buffer
+When updating text in a buffer you may notice an overlap of the old string that used to be there. To get around this you should clear the buffer like so:
+
+```
+_bzero(&stringBuffer sizeof(stringBuffer));
+```
+
 ## Concatenation:
 **text.c** :: `char* strcat(char* dest, const char str);`
 
