@@ -3,7 +3,7 @@
 ## Creating a string buffer
 In the file you wish to use a string in create a variable near the top like so:
 ```c
-char stringBuffer[0x100];                    //0x100 should be plenty of size
+char stringBuffer[0x100];  //0x100 should be plenty of size
 ```
 
 *remember to not go over the 0x100 value as it could cause unforseen issues*
@@ -32,10 +32,10 @@ In order to insert values into strings you can use the sprintf like functions:
 
 ```c
 // Set stringBuffer equal to the string
-_sprtinf(&stringBuffer, "text %d", value);         // string = "text 40" (for example)
+_sprtinf(&stringBuffer, "text %d", value);  // string = "text 40" (for example)
 
 // Append sprintf to the current string (similar to strcat usage)
-_sprintfcat(&stringBuffer, "text %d", value);       // Add a space if necessary when appending
+_sprintfcat(&stringBuffer, "text %d", value);  // Add a space if necessary when appending
 ```
 
 <br/>
@@ -50,7 +50,7 @@ Whereas ascii uses a char, we must use u16 buffers for this as the chameleon twi
 ### Usage:
 // Given a buffer with text for example: `stringBuffer = "test"`
 ```c
-convertAsciiToText(&printBuffer, stringBuffer);                     //printBuffer is now valid for Printing
+convertAsciiToText(&printBuffer, stringBuffer);  //printBuffer is now valid for Printing
 ```
 
 ## Printing to screen
